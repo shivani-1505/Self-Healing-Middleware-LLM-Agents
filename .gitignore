@@ -1,0 +1,5 @@
+.venv/
+data/
+self_healing_agent/.env
+__pycache__/
+.DS_Store

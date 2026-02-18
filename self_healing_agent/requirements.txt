@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+scipy
+litellm
+python-dotenv
+requests
+pytest
+sentence-transformers
+scikit-learn
+numpy
