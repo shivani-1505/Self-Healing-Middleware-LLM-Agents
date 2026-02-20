@@ -3,7 +3,7 @@ import sys
 import os
 
 # 1. SETUP: Paths
-TOOLBENCH_PATH = "/Users/bala/Desktop/ToolBench" 
+TOOLBENCH_PATH = "/Users/bshivn/ToolBench" 
 sys.path.append(TOOLBENCH_PATH)
 sys.path.append(os.path.join(TOOLBENCH_PATH, "toolbench/inference"))
 sys.path.append(os.path.join(os.getcwd(), "self_healing_agent"))
@@ -12,7 +12,7 @@ from toolbench_bridge import HealedToolEnv
 
 def run_test_query():
     class MockArgs:
-        tool_root_dir = os.path.join(os.getcwd(), "data/toolenv/tools/")
+        tool_root_dir = "/Users/bshivn/Downloads/data/toolenv/tools/"
         toolbench_key = "your_key_here" 
         rapidapi_key = ""
         use_rapidapi_key = False

@@ -4,8 +4,10 @@ import json
 
 # 1. SETUP PATHS
 # Change this to the actual path where you cloned ToolBench
-TOOLBENCH_PATH = "/Users/bala/Desktop/ToolBench" 
+TOOLBENCH_PATH = "/Users/bshivn/ToolBench" 
 sys.path.append(TOOLBENCH_PATH)
+sys.path.append(os.path.join(TOOLBENCH_PATH, "toolbench/inference"))
+sys.path.append(os.path.join(os.getcwd(), "self_healing_agent"))
 
 # 2. IMPORT TOOLBENCH & YOUR CORE
 from toolbench.inference.Downstream_tasks.rapidapi import rapidapi_wrapper

@@ -6,7 +6,7 @@ import time
 import re
 
 # --- 1. SETUP PATHS ---
-TOOLBENCH_PATH = "/Users/bala/Desktop/ToolBench" 
+TOOLBENCH_PATH = "/Users/bshivn/ToolBench" 
 sys.path.append(TOOLBENCH_PATH)
 sys.path.append(os.path.join(TOOLBENCH_PATH, "toolbench/inference"))
 sys.path.append(os.path.join(os.getcwd(), "self_healing_agent"))
@@ -74,7 +74,7 @@ st.markdown("""
 
 # --- 3. MOCK ARGUMENTS ---
 class MockArgs:
-    tool_root_dir = os.path.join(os.getcwd(), "data/toolenv/tools/")
+    tool_root_dir = "/Users/bshivn/Downloads/data/toolenv/tools/"
     toolbench_key = "test"
     rapidapi_key = "e7a99ca89dmsh61cc5372b52aa01p10bec7jsn98b92f9fccba"
     use_rapidapi_key = True

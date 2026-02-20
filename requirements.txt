@@ -1,0 +1,48 @@
+# Core dependencies
+fastapi
+uvicorn
+scipy
+numpy
+requests
+python-dotenv
+
+# ML/NLP dependencies
+sentence-transformers
+scikit-learn
+
+# LLM integration
+litellm
+anthropic
+
+# UI
+streamlit
+
+# Testing
+pytest
+
+# ToolBench dependencies (required for integration)
+termcolor
+tqdm
+flask
+flask_cors
+pydantic
+httpx
+rich
+markdown-it-py
+prompt-toolkit
+shortuuid
+psutil
+
+# Deep Learning & Model dependencies
+peft
+transformers
+torch
+openai
+tiktoken
+rouge
+sentencepiece
+accelerate
+bitsandbytes
+langchain
+deepspeed
+tensorboard
